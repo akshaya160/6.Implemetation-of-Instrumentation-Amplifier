@@ -34,15 +34,23 @@ The output of Instumentation amplifier is given by
 
   **CIRCUIT DIAGRAM**
 
+<img width="899" height="1599" alt="WhatsApp Image 2026-12-08 at 8 38 04 AM" src="https://github.com/user-attachments/assets/25e69534-75f0-4b22-a876-b5213c19afb0" />
 
   **MODEL GRAPH:**
 
+<img width="899" height="1599" alt="image" src="https://github.com/user-attachments/assets/916600c6-3960-45ba-b869-cb850db71a2d" />
+
+**GRAPH:**
+
+<img width="899" height="1599" alt="image" src="https://github.com/user-attachments/assets/c591e6d7-2a50-4765-8397-37722be06a68" />
 
   **TABULATION:**
- 
+ <img width="899" height="1599" alt="image" src="https://github.com/user-attachments/assets/43645e61-3329-4c13-8276-584fa837d5fd" />
+
 
 **MODEL CALCULATION:**
 
+<img width="899" height="1599" alt="image" src="https://github.com/user-attachments/assets/e38574d0-4f5f-473f-8484-03b1175146f6" />
 
 
 **RESULT:**
